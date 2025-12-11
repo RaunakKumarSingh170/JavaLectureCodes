@@ -6,7 +6,7 @@ class kutta extends Animaliaa{
         System.out.println("om patel........");
     }
 }
-class a{
+class ab{
     public static void main(String[] args) {
         Animaliaa obj = new kutta();
         obj.Eat();
